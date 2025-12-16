@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+	
+}
+:root{
+	--color-negro:#2D2D2D;
+	--colo-contenido:#898989;
+	--color-verde:#72b529;
+	--fondo-gris:#FAFAFA;
+	--fondo-clients:#F7F7F7;
+	--fondo-footer:#2c2e2e;
+	--color-footer:#888888;
+	--menu-hover:#2293D7;
+}
+	
+h1,h2,h3,h4,h5,h6{
+	font-family: "Montserrat", sans-serif;
+	font-weight: bold;
+	color: #000;
+	}	
+
+p{
+	font-family: "Roboto", sans-serif;
+}
+
+i{
+	color: var(--color-verde)
+}
+header{
+	background-color: #fff;
+	padding: 20px 0;
+}
+
+#hero{
+	background-image: url("../img/hero_oshine_v6.jpeg");
+	background-size: cover;
+	background-position: center;
+	background-color: rgba(0,0,0,0.35);
+	background-blend-mode: multiply;
+	padding: 20% 0;
+}
+
+#hero h1{
+	color: #fff;
+}
+
+#hero p{
+	color: #fff;
+}
+
+.green-h1{
+	color: var(--color-verde) 
+}
+		
+		
+		
+.btn-green{
+	padding: 18px 40px;
+	border-radius: 0;
+	text-transform: uppercase;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	border-color: transparent;
+	color:#fff;
+	
+}
+
+.btn-tp{
+	padding: 18px 40px;
+	border-radius: 0;
+	text-transform: uppercase;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	border-color: #FFFFFF;
+	
+	
+}
+
+
+#results{ 
+	padding: 10% 0;
+}
+
+#clients {
+	padding: 10% 0;
+	background-color: var(--fondo-clients)
+}
+
+#testimonials{
+	background-image: url("../img/oshine-testi.jpeg");
+	background-size: cover;
+	background-position: center;
+	background-color: rgba(0,0,0,0.35);
+	background-blend-mode: multiply;
+	padding: 15% 0;
+}
+
+#testimonials p{
+	color: #fff;
+	font: 400;
+	text-align: center;
+}
+
+
+
+footer{
+	background-color: var(--fondo-footer);
+	color: var(--color-footer);
+	padding: 20px 0;
+	text-align: center;
+	font-size: 13px;
+}
+
+
+#cta{
+	background-color: #72b529;
+	color: #FFF;
+	padding: 50px 0;
+	text-align: center;
+}
+#cta h2{
+	display: inline;
+	font-size: 20px;
+	letter-spacing: 1px;
+	margin-right: 20px;
+	margin-bottom: 0;
+  	vertical-align: middle;
+}
+#cta .btn{
+	font-size: 13px;
+	border-width: 2px;
+  	border-color: #ffffff;
+	background-color: transparent;
+	padding: 10px 20px;
+	color: #fff;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-weight: 400;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
